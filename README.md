@@ -6,11 +6,11 @@
 | **Model**     | **Datasets** |  **mAP@0.5**  | **mAP@0.5:0.95** | **Params** | **Weight**                                                                                           |
 |:-------------:|:------------:|:---------------------:|:------------------------:|:----------:|:----------------------------------------------------------------------------------------------------:|
 | YOLOv8s       | VisDrone     |         33.1%         |          18.9%           | 11.1M      | [Download](https://pan.baidu.com/s/1fvyu_ZMK8CFsWPI69ClVKA?pwd=m5ja) |
-| DCAS++  | VisDrone     |         39.8%         |          23.4%           | 5.5M      | [Download](https://pan.baidu.com/s/1ZR0aqnQ-pTGmIP8uOZ06KQ?pwd=ptb8) |
+| DCAS++  | VisDrone     |         39.8%         |          23.4%           | 5.5M      | [Download](https://pan.baidu.com/s/1vCqwqprU7z5NKCKXz5FhOw?pwd=mtrr) |
 | YOLOv8s       | BDD100K      |         53.6%         |          31.1%           | 11.1M      | [Download](https://pan.baidu.com/s/1pdX5B97T1_Jlz33e3JKkBA?pwd=2hqz) |
-| DCAS++ | BDD100K      |         58.1%         |          34.4%           | 5.5M      | [Download](https://pan.baidu.com/s/10kP0swizT-FPApCVp4vxAQ?pwd=b5v9) |
+| DCAS++ | BDD100K      |         58.1%         |          34.4%           | 5.5M      | [Download](https://pan.baidu.com/s/1XMZ8lBgRg3AM8tUjZ34Jsw?pwd=pjs7) |
 | YOLOv8s       | TT100K       |         85.4%         |          65.4%           | 11.1M      | [Download](https://pan.baidu.com/s/1aVF3kHTi06_0vQlTT7pJhg?pwd=mb9p) |
-| DCAS++  | TT100K       |         94.9%         |          72.8%           | 5.5M      | [Download](https://pan.baidu.com/s/1FlDthdsDCMxwh88Xc8smcw?pwd=hsr6) |
+| DCAS++  | TT100K       |         94.9%         |          72.8%           | 5.5M      | [Download](https://pan.baidu.com/s/1LTgQj0uTGO8qX04WG34Xng?pwd=m2nm) |
 
 ### Data download
 Note that all data has been cleaned and converted to YOLO format labels.
